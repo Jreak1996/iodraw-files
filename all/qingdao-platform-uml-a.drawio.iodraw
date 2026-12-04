@@ -1,0 +1,306 @@
+<mxfile host="www.iodraw.com" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36" version="24.7.17" pages="2">
+  <diagram id="9jyq0qhs-qwwr" name="图一A 双通道交互">
+    <mxGraphModel dx="1834" dy="1136" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" value="图一 A｜跨平台数据交互 · 双通道路由" style="text;align=center;verticalAlign=middle;fontSize=20;fontColor=#0f172a;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="12" width="760" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="3" value="互联网渠道同步调用、同步返回；青岛征信及内部ETL经云创平台异步获取。" style="text;align=center;verticalAlign=middle;fontSize=11;fontColor=#475569;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="42" width="760" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="4" value="普惠助手" style="fillColor=#dbeafe;strokeColor=#64748b;fontSize=10;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="22" y="72" width="96" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="5" value="" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="115" as="sourcePoint" />
+            <mxPoint x="70" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" value="接口平台&lt;br&gt;DMZ内网" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=10;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="132" y="72" width="96" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="7" value="" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="115" as="sourcePoint" />
+            <mxPoint x="180" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" value="Gateway&lt;br&gt;托管云 / DMZ外网" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=10;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="242" y="72" width="96" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="9" value="" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="115" as="sourcePoint" />
+            <mxPoint x="290" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" value="互联网渠道&lt;br&gt;百行 · 朴道 · 华付" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=10;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="352" y="72" width="96" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="11" value="" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="115" as="sourcePoint" />
+            <mxPoint x="400" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" value="云创平台&lt;br&gt;内网" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=10;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="462" y="72" width="96" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="13" value="" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="115" as="sourcePoint" />
+            <mxPoint x="510" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" value="青岛征信&lt;br&gt;外部接口" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=10;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="572" y="72" width="96" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="15" value="" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="115" as="sourcePoint" />
+            <mxPoint x="620" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" value="内部ETL&lt;br&gt;内部数据源" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=10;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="682" y="72" width="96" height="43" as="geometry" />
+        </mxCell>
+        <mxCell id="17" value="" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="115" as="sourcePoint" />
+            <mxPoint x="730" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="18" value="" style="fillColor=none;strokeColor=#0891b2;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="125" width="760" height="177" as="geometry" />
+        </mxCell>
+        <mxCell id="19" value="opt [通道一：互联网渠道，同步调用 / 同步返回]" style="fillColor=#f1f5f9;strokeColor=#0891b2;fontSize=11;align=left;spacingLeft=8;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="125" width="350" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="20" value="1 同步查询请求" style="endArrow=block;endFill=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="165" as="sourcePoint" />
+            <mxPoint x="180" y="165" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="22" value="2 转发同步请求" style="endArrow=block;endFill=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="189" as="sourcePoint" />
+            <mxPoint x="290" y="189" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" value="3 同步调用渠道接口" style="endArrow=block;endFill=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="213" as="sourcePoint" />
+            <mxPoint x="400" y="213" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" value="4 同步返回数据或错误" style="endArrow=open;endFill=0;dashed=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="237" as="sourcePoint" />
+            <mxPoint x="290" y="237" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" value="5 透传同步响应" style="endArrow=open;endFill=0;dashed=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="290" y="261" as="sourcePoint" />
+            <mxPoint x="180" y="261" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="26" value="6 同步返回结果" style="endArrow=open;endFill=0;dashed=1;strokeColor=#0284c7;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="180" y="285" as="sourcePoint" />
+            <mxPoint x="70" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="27" value="" style="fillColor=none;strokeColor=#059669;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="311" width="760" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="28" value="opt [通道二：青岛征信 / 内部ETL，经云创平台异步取数]" style="fillColor=#f1f5f9;strokeColor=#059669;fontSize=11;align=left;spacingLeft=8;fontStyle=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="20" y="311" width="350" height="18" as="geometry" />
+        </mxCell>
+        <mxCell id="29" value="1 提交异步取数任务（请求号 / 授权 / 数据类型）" style="endArrow=open;endFill=0;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="352" as="sourcePoint" />
+            <mxPoint x="510" y="352" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="30" value="2 返回 taskId / 已受理" style="endArrow=open;endFill=0;dashed=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="372" as="sourcePoint" />
+            <mxPoint x="70" y="372" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="31" value="3a 专线异步查询" style="endArrow=open;endFill=0;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="392" as="sourcePoint" />
+            <mxPoint x="620" y="392" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="32" value="4a 结果就绪通知" style="endArrow=open;endFill=0;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="412" as="sourcePoint" />
+            <mxPoint x="510" y="412" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="33" value="3b 发起ETL异步取数" style="endArrow=open;endFill=0;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="432" as="sourcePoint" />
+            <mxPoint x="730" y="432" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="34" value="5 云创平台回调终态结果" style="endArrow=open;endFill=0;strokeColor=#059669;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="472" as="sourcePoint" />
+            <mxPoint x="70" y="472" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="35" value="青岛征信经专线接入云创平台；内部ETL也由云创平台承接。3a/4a 与 3b/4b 按数据源选择。" style="text;align=center;verticalAlign=middle;fontSize=11;fontColor=#475569;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="513" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="36" value="互联网通道不返回异步任务号、不做结果回调；Gateway 仅透传同步请求与响应。" style="text;align=center;verticalAlign=middle;fontSize=11;fontColor=#475569;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="539" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="37" value="云创异步通道：taskId 仅表示受理；采用回调为主、低频查询补偿，详见「图一 B」。" style="text;align=center;verticalAlign=middle;fontSize=10;fontColor=#475569;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="30" y="565" width="740" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="etlReturn" value="4b 结果就绪后返回数据 / 批次" style="endArrow=open;endFill=0;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="452" as="sourcePoint" />
+            <mxPoint x="510" y="452" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ackY" value="6 可靠保存后确认" style="endArrow=open;endFill=0;dashed=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="70" y="492" as="sourcePoint" />
+            <mxPoint x="510" y="492" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="gnwbe98f-sqei" name="图一B 回调与补偿">
+    <mxGraphModel dx="1112" dy="646" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2" parent="1" style="text;align=center;verticalAlign=middle;fontSize=20;fontColor=#0f172a;whiteSpace=wrap;html=1;" value="图一 B｜异步受理 · 结果回调与查询补偿" vertex="1">
+          <mxGeometry height="28" width="760" x="20" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="3" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontColor=#475569;whiteSpace=wrap;html=1;" value="仅适用于青岛征信与内部ETL：均经云创平台异步获取；互联网同步渠道不采用此流程。" vertex="1">
+          <mxGeometry height="20" width="760" x="20" y="42" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" style="fillColor=#dbeafe;strokeColor=#64748b;fontSize=12;fontStyle=1;whiteSpace=wrap;html=1;" value="普惠助手" vertex="1">
+          <mxGeometry height="43" width="190" x="40" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="5" edge="1" parent="1" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="115" as="sourcePoint" />
+            <mxPoint x="135" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="6" parent="1" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=12;fontStyle=1;whiteSpace=wrap;html=1;" value="云创平台&lt;br&gt;异步任务承接方" vertex="1">
+          <mxGeometry height="43" width="190" x="305" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="7" edge="1" parent="1" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="115" as="sourcePoint" />
+            <mxPoint x="400" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8" parent="1" style="fillColor=#f1f5f9;strokeColor=#64748b;fontSize=12;fontStyle=1;whiteSpace=wrap;html=1;" value="异步数据源&lt;br&gt;青岛征信 / 内部ETL" vertex="1">
+          <mxGeometry height="43" width="190" x="570" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="9" edge="1" parent="1" style="dashed=1;endArrow=none;strokeColor=#94a3b8;html=1;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="115" as="sourcePoint" />
+            <mxPoint x="665" y="518" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="10" parent="1" style="fillColor=none;strokeColor=#0891b2;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="255" width="760" x="20" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" style="fillColor=#f1f5f9;strokeColor=#0891b2;fontSize=11;align=left;spacingLeft=8;fontStyle=1;whiteSpace=wrap;html=1;" value="主流程 [回调为主]" vertex="1">
+          <mxGeometry height="22" width="350" x="20" y="126" as="geometry" />
+        </mxCell>
+        <mxCell id="12" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="1 提交取数任务：bizRequestId / 主体 / 授权 / dataType">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="136" y="174" as="sourcePoint" />
+            <mxPoint x="401" y="174" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="13" parent="1" style="text;align=center;verticalAlign=middle;fontSize=10;fontColor=#475569;whiteSpace=wrap;html=1;" value="鉴权、幂等校验；持久化任务后受理" vertex="1">
+          <mxGeometry height="20" width="235" x="420" y="174" as="geometry" />
+        </mxCell>
+        <mxCell id="14" edge="1" parent="1" style="endArrow=open;endFill=0;dashed=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="2 返回 taskId / 已受理（不代表取数成功）">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="208" as="sourcePoint" />
+            <mxPoint x="135" y="208" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="15" edge="1" parent="1" style="endArrow=open;endFill=0;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="3 异步取数（青岛征信经专线；ETL内部链路）">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="240" as="sourcePoint" />
+            <mxPoint x="665" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="16" edge="1" parent="1" style="endArrow=open;endFill=0;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="4 结果就绪后返回 / 通知数据、空结果或错误">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="665" y="268" as="sourcePoint" />
+            <mxPoint x="400" y="268" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" parent="1" style="text;align=center;verticalAlign=middle;fontSize=10;fontColor=#475569;whiteSpace=wrap;html=1;" value="保存成功 / 失败 / 超时终态及待回调事件" vertex="1">
+          <mxGeometry height="20" width="260" x="411" y="278" as="geometry" />
+        </mxCell>
+        <mxCell id="18" edge="1" parent="1" style="endArrow=open;endFill=0;strokeColor=#0284c7;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="5 云创回调：taskId / 请求号 / 事件号 / 结果版本及结果">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="314" as="sourcePoint" />
+            <mxPoint x="135" y="314" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" parent="1" style="text;align=center;verticalAlign=middle;fontSize=10;fontColor=#475569;whiteSpace=wrap;html=1;" value="验签、幂等去重；可靠保存结果后确认" vertex="1">
+          <mxGeometry height="20" width="238" x="150" y="325" as="geometry" />
+        </mxCell>
+        <mxCell id="20" edge="1" parent="1" style="endArrow=open;endFill=0;dashed=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="6 确认接收；未确认则平台退避重试">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="135" y="360" as="sourcePoint" />
+            <mxPoint x="400" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="21" parent="1" style="fillColor=none;strokeColor=#d97706;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="117" width="760" x="20" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" style="fillColor=#f1f5f9;strokeColor=#d97706;fontSize=11;align=left;spacingLeft=8;fontStyle=1;whiteSpace=wrap;html=1;" value="opt [超过预期时间仍未取得终态结果]" vertex="1">
+          <mxGeometry height="22" width="350" x="20" y="393" as="geometry" />
+        </mxCell>
+        <mxCell id="23" edge="1" parent="1" style="endArrow=block;endFill=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="7 低频查询任务状态及结果（不重新触发取数）">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="136" y="440" as="sourcePoint" />
+            <mxPoint x="401" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="24" edge="1" parent="1" style="endArrow=open;endFill=0;dashed=1;strokeColor=#334155;rounded=0;fontSize=10;labelBackgroundColor=#ffffff;verticalAlign=bottom;spacingBottom=3;html=1;" value="8 返回状态及结果 / 受鉴权结果引用">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="400" y="461" as="sourcePoint" />
+            <mxPoint x="135" y="461" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" parent="1" style="text;align=center;verticalAlign=middle;fontSize=10;fontColor=#475569;whiteSpace=wrap;html=1;" value="与回调共用去重处理；大结果按引用另行读取" vertex="1">
+          <mxGeometry height="22" width="237" x="150" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontColor=#475569;whiteSpace=wrap;html=1;" value="可靠性：获取成功与通知送达分别记录；回调失败只重推通知，不重复向数据源取数。" vertex="1">
+          <mxGeometry height="20" width="740" x="30" y="530" as="geometry" />
+        </mxCell>
+        <mxCell id="27" parent="1" style="text;align=center;verticalAlign=middle;fontSize=11;fontColor=#475569;whiteSpace=wrap;html=1;" value="结果管理：记录数据来源、数据日期 / ETL批次、有效期，再推进核查、准入、额度或报告节点。" vertex="1">
+          <mxGeometry height="20" width="740" x="30" y="555" as="geometry" />
+        </mxCell>
+        <mxCell id="28" parent="1" style="text;align=center;verticalAlign=middle;fontSize=10;fontColor=#475569;whiteSpace=wrap;html=1;" value="云创与数据源之间的受理标识、通知或查询协议待细化；云创对普惠助手提供任务回调及查询补偿。" vertex="1">
+          <mxGeometry height="16" width="740" x="30" y="579" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
